@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>sticks3-mouse</string>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.zitong-zhang.sticks3-mouse</string>
+	<key>CFBundleName</key>
+	<string>sticks3-mouse</string>
+	<key>CFBundleVersion</key>
+	<string>1.0</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>连接 StickS3 空中鼠标以接收指针移动和按键手势。</string>
+</dict>
+</plist>

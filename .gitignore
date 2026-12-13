@@ -1,0 +1,6 @@
+.DS_Store
+/build/
+firmware/*/build/
+mac/.build/
+mac/.swiftpm/
+__pycache__/
